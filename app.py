@@ -22,6 +22,7 @@ def load_model():
 
 
 st.title("🍎 Klasifikasi Penyakit Daun Apel")
+st.markdown("**Disusun oleh:**  \nNaufal Dimas Raya (202310370311391)  \nRachel Amanda Fausta (202310370311386)")
 st.write("Unggah foto **satu daun apel** (JPG/PNG). Model: MobileNetV2 (transfer learning).")
 
 file = st.file_uploader("Pilih gambar daun", type=["jpg", "jpeg", "png"])
